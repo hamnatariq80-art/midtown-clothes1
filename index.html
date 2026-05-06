@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I love clothes</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Midtown Manhattan shopping guide • 1-mile radius from 1411 Broadway</p>
+    <h1>I love clothes</h1>
+    <p class="lede">A bright spring guide to major clothing stores, department stores, sportswear shops, and thrift/vintage finds near the Garment District, Times Square, Bryant Park, Herald Square, Fifth Avenue, and Chelsea.</p>
+    <div class="hero-actions"><a href="#stores">Browse stores</a><a href="#feedback" class="secondary">Leave feedback</a></div>
+  </div>
+</header>
+<main>
+<section class="notice">
+  <strong>Note:</strong> Store openings, hours, and exact inventory change often. Store names below link to review searches. Map buttons open the store/location in Google Maps. Distances are approximate walking/straight-line estimates from 1411 Broadway.
+</section>
+<section class="controls" aria-label="Filters">
+  <input id="search" type="search" placeholder="Search by store, area, category...">
+  <button data-filter="All" class="active">All</button>
+  <button data-filter="Major">Major</button>
+  <button data-filter="Luxury">Luxury</button>
+  <button data-filter="Vintage / thrift">Vintage / thrift</button>
+</section>
+<section id="stores" class="grid">
+
+  <article class="card" data-type="Major" data-search="macy’s herald square department store herald square iconic flagship with floors of apparel, shoes, beauty, and accessories.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Macy’s+Herald+Square+151+W+34th+St+reviews" target="_blank" rel="noopener">Macy’s Herald Square</a></h2>
+    <p class="meta">Department store • Herald Square • 0.4 mi</p>
+    <p>Iconic flagship with floors of apparel, shoes, beauty, and accessories.</p>
+    <p class="address">151 W 34th St</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Macy’s+Herald+Square+151+W+34th+St" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="zara bryant park fashion chain bryant park trend-focused women’s, men’s, and kids’ clothing.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Zara+Bryant+Park+500+5th+Ave+reviews" target="_blank" rel="noopener">Zara Bryant Park</a></h2>
+    <p class="meta">Fashion chain • Bryant Park • 0.3 mi</p>
+    <p>Trend-focused women’s, men’s, and kids’ clothing.</p>
+    <p class="address">500 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Zara+Bryant+Park+500+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="h&amp;m times square fashion chain times square large fast-fashion flagship close to 1411 broadway.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=H&M+Times+Square+1472+Broadway+reviews" target="_blank" rel="noopener">H&amp;M Times Square</a></h2>
+    <p class="meta">Fashion chain • Times Square • 0.2 mi</p>
+    <p>Large fast-fashion flagship close to 1411 Broadway.</p>
+    <p class="address">1472 Broadway</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=H&M+Times+Square+1472+Broadway" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="h&amp;m herald square fashion chain herald square affordable basics and seasonal collections.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=H&M+Herald+Square+34th+St+&+Broadway+reviews" target="_blank" rel="noopener">H&amp;M Herald Square</a></h2>
+    <p class="meta">Fashion chain • Herald Square • 0.4 mi</p>
+    <p>Affordable basics and seasonal collections.</p>
+    <p class="address">34th St &amp; Broadway</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=H&M+Herald+Square+34th+St+&+Broadway" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="uniqlo 5th avenue basics / casualwear fifth avenue lifewear basics, outerwear, heattech, denim, and tailoring.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=UNIQLO+5th+Avenue+666+5th+Ave+reviews" target="_blank" rel="noopener">UNIQLO 5th Avenue</a></h2>
+    <p class="meta">Basics / casualwear • Fifth Avenue • 0.8 mi</p>
+    <p>LifeWear basics, outerwear, Heattech, denim, and tailoring.</p>
+    <p class="address">666 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=UNIQLO+5th+Avenue+666+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="old navy times square affordable casualwear midtown everyday basics, activewear, denim, and family clothing.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Old+Navy+Times+Square+150+W+34th+St+/+Times+Sq+area+reviews" target="_blank" rel="noopener">Old Navy Times Square</a></h2>
+    <p class="meta">Affordable casualwear • Midtown • 0.4 mi</p>
+    <p>Everyday basics, activewear, denim, and family clothing.</p>
+    <p class="address">150 W 34th St / Times Sq area</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Old+Navy+Times+Square+150+W+34th+St+/+Times+Sq+area" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="gap times square casualwear times square denim, tees, work staples, and seasonal basics.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Gap+Times+Square+1514+Broadway+reviews" target="_blank" rel="noopener">Gap Times Square</a></h2>
+    <p class="meta">Casualwear • Times Square • 0.3 mi</p>
+    <p>Denim, tees, work staples, and seasonal basics.</p>
+    <p class="address">1514 Broadway</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Gap+Times+Square+1514+Broadway" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="banana republic rockefeller center workwear / polished casual rockefeller center office-friendly separates, dresses, suiting, and outerwear.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Banana+Republic+Rockefeller+Center+626+5th+Ave+reviews" target="_blank" rel="noopener">Banana Republic Rockefeller Center</a></h2>
+    <p class="meta">Workwear / polished casual • Rockefeller Center • 0.7 mi</p>
+    <p>Office-friendly separates, dresses, suiting, and outerwear.</p>
+    <p class="address">626 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Banana+Republic+Rockefeller+Center+626+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="urban outfitters herald square lifestyle / casualwear herald square youthful clothing, accessories, home, and beauty.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Urban+Outfitters+Herald+Square+1333+Broadway+reviews" target="_blank" rel="noopener">Urban Outfitters Herald Square</a></h2>
+    <p class="meta">Lifestyle / casualwear • Herald Square • 0.3 mi</p>
+    <p>Youthful clothing, accessories, home, and beauty.</p>
+    <p class="address">1333 Broadway</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Urban+Outfitters+Herald+Square+1333+Broadway" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="aritzia fifth avenue contemporary women’s rockefeller center elevated basics, coats, dresses, and work-to-weekend staples.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Aritzia+Fifth+Avenue+608+5th+Ave+reviews" target="_blank" rel="noopener">Aritzia Fifth Avenue</a></h2>
+    <p class="meta">Contemporary women’s • Rockefeller Center • 0.7 mi</p>
+    <p>Elevated basics, coats, dresses, and work-to-weekend staples.</p>
+    <p class="address">608 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Aritzia+Fifth+Avenue+608+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="anthropologie rockefeller center women’s / lifestyle rockefeller center dresses, statement pieces, accessories, and home goods.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Anthropologie+Rockefeller+Center+50+Rockefeller+Plaza+reviews" target="_blank" rel="noopener">Anthropologie Rockefeller Center</a></h2>
+    <p class="meta">Women’s / lifestyle • Rockefeller Center • 0.7 mi</p>
+    <p>Dresses, statement pieces, accessories, and home goods.</p>
+    <p class="address">50 Rockefeller Plaza</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Anthropologie+Rockefeller+Center+50+Rockefeller+Plaza" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="madewell fifth avenue denim / casualwear midtown denim-forward casual pieces and leather accessories.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Madewell+Fifth+Avenue+1165+5th+Ave?+/+Midtown+search+reviews" target="_blank" rel="noopener">Madewell Fifth Avenue</a></h2>
+    <p class="meta">Denim / casualwear • Midtown • ~0.8 mi</p>
+    <p>Denim-forward casual pieces and leather accessories.</p>
+    <p class="address">1165 5th Ave? / Midtown search</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Madewell+Fifth+Avenue+1165+5th+Ave?+/+Midtown+search" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="levi’s times square denim times square jeans, jackets, tees, and classic denim fits.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Levi’s+Times+Square+1535+Broadway+reviews" target="_blank" rel="noopener">Levi’s Times Square</a></h2>
+    <p class="meta">Denim • Times Square • 0.3 mi</p>
+    <p>Jeans, jackets, tees, and classic denim fits.</p>
+    <p class="address">1535 Broadway</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Levi’s+Times+Square+1535+Broadway" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="american eagle times square denim / casualwear times square jeans, sweats, casual tops, and aerie nearby/inside market presence.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=American+Eagle+Times+Square+1551+Broadway+reviews" target="_blank" rel="noopener">American Eagle Times Square</a></h2>
+    <p class="meta">Denim / casualwear • Times Square • 0.3 mi</p>
+    <p>Jeans, sweats, casual tops, and Aerie nearby/inside market presence.</p>
+    <p class="address">1551 Broadway</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=American+Eagle+Times+Square+1551+Broadway" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="forever 21 times square fast fashion times square budget trend pieces, accessories, and event outfits.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Forever+21+Times+Square+1540+Broadway+reviews" target="_blank" rel="noopener">Forever 21 Times Square</a></h2>
+    <p class="meta">Fast fashion • Times Square • 0.3 mi</p>
+    <p>Budget trend pieces, accessories, and event outfits.</p>
+    <p class="address">1540 Broadway</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Forever+21+Times+Square+1540+Broadway" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="nordstrom nyc flagship department store columbus circle / midtown north designer and contemporary clothing, shoes, beauty, and styling services.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Nordstrom+NYC+Flagship+225+W+57th+St+reviews" target="_blank" rel="noopener">Nordstrom NYC Flagship</a></h2>
+    <p class="meta">Department store • Columbus Circle / Midtown North • 1.0 mi</p>
+    <p>Designer and contemporary clothing, shoes, beauty, and styling services.</p>
+    <p class="address">225 W 57th St</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Nordstrom+NYC+Flagship+225+W+57th+St" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="nordstrom men’s store nyc menswear department store midtown north menswear, shoes, tailoring, and designer labels.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Nordstrom+Men’s+Store+NYC+235+W+57th+St+reviews" target="_blank" rel="noopener">Nordstrom Men’s Store NYC</a></h2>
+    <p class="meta">Menswear department store • Midtown North • 1.0 mi</p>
+    <p>Menswear, shoes, tailoring, and designer labels.</p>
+    <p class="address">235 W 57th St</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Nordstrom+Men’s+Store+NYC+235+W+57th+St" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Luxury" data-search="saks fifth avenue luxury department store fifth avenue luxury designers, shoes, handbags, beauty, and occasionwear.">
+    <div class="pill">Luxury</div>
+    <h2><a href="https://www.google.com/search?q=Saks+Fifth+Avenue+611+5th+Ave+reviews" target="_blank" rel="noopener">Saks Fifth Avenue</a></h2>
+    <p class="meta">Luxury department store • Fifth Avenue • 0.7 mi</p>
+    <p>Luxury designers, shoes, handbags, beauty, and occasionwear.</p>
+    <p class="address">611 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Saks+Fifth+Avenue+611+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Luxury" data-search="bergdorf goodman luxury department store fifth avenue high-end designer fashion, accessories, and shoes.">
+    <div class="pill">Luxury</div>
+    <h2><a href="https://www.google.com/search?q=Bergdorf+Goodman+754+5th+Ave+reviews" target="_blank" rel="noopener">Bergdorf Goodman</a></h2>
+    <p class="meta">Luxury department store • Fifth Avenue • 1.0 mi</p>
+    <p>High-end designer fashion, accessories, and shoes.</p>
+    <p class="address">754 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Bergdorf+Goodman+754+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="bloomingdale’s 59th street department store midtown east just outside the strict mile for some routes, but a major midtown clothing anchor.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Bloomingdale’s+59th+Street+1000+3rd+Ave+reviews" target="_blank" rel="noopener">Bloomingdale’s 59th Street</a></h2>
+    <p class="meta">Department store • Midtown East • ~1.1 mi</p>
+    <p>Just outside the strict mile for some routes, but a major Midtown clothing anchor.</p>
+    <p class="address">1000 3rd Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Bloomingdale’s+59th+Street+1000+3rd+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="mango fifth avenue fashion chain fifth avenue contemporary women’s and men’s clothing.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Mango+Fifth+Avenue+711+5th+Ave+reviews" target="_blank" rel="noopener">Mango Fifth Avenue</a></h2>
+    <p class="meta">Fashion chain • Fifth Avenue • 0.9 mi</p>
+    <p>Contemporary women’s and men’s clothing.</p>
+    <p class="address">711 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Mango+Fifth+Avenue+711+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="cos fifth avenue minimalist fashion bryant park / fifth ave modern, minimalist apparel and accessories.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=COS+Fifth+Avenue+505+5th+Ave+/+Fifth+Ave+area+reviews" target="_blank" rel="noopener">COS Fifth Avenue</a></h2>
+    <p class="meta">Minimalist fashion • Bryant Park / Fifth Ave • 0.4 mi</p>
+    <p>Modern, minimalist apparel and accessories.</p>
+    <p class="address">505 5th Ave / Fifth Ave area</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=COS+Fifth+Avenue+505+5th+Ave+/+Fifth+Ave+area" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="&amp; other stories fifth avenue women’s fashion fifth avenue polished dresses, knits, tailoring, shoes, and accessories.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=&+Other+Stories+Fifth+Avenue+575+5th+Ave+reviews" target="_blank" rel="noopener">&amp; Other Stories Fifth Avenue</a></h2>
+    <p class="meta">Women’s fashion • Fifth Avenue • 0.6 mi</p>
+    <p>Polished dresses, knits, tailoring, shoes, and accessories.</p>
+    <p class="address">575 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=&+Other+Stories+Fifth+Avenue+575+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="j.crew rockefeller center classic casual / workwear rockefeller center button-downs, chinos, suiting, cashmere, and everyday pieces.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=J.Crew+Rockefeller+Center+30+Rockefeller+Plaza+area+reviews" target="_blank" rel="noopener">J.Crew Rockefeller Center</a></h2>
+    <p class="meta">Classic casual / workwear • Rockefeller Center • 0.7 mi</p>
+    <p>Button-downs, chinos, suiting, cashmere, and everyday pieces.</p>
+    <p class="address">30 Rockefeller Plaza area</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=J.Crew+Rockefeller+Center+30+Rockefeller+Plaza+area" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="muji times square basics / lifestyle times square simple basics, socks, bags, and lifestyle goods.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Muji+Times+Square+620+8th+Ave+/+Times+Sq+area+reviews" target="_blank" rel="noopener">Muji Times Square</a></h2>
+    <p class="meta">Basics / lifestyle • Times Square • 0.4 mi</p>
+    <p>Simple basics, socks, bags, and lifestyle goods.</p>
+    <p class="address">620 8th Ave / Times Sq area</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Muji+Times+Square+620+8th+Ave+/+Times+Sq+area" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="primark herald square budget fashion herald square low-cost clothing, basics, pajamas, accessories, and home.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Primark+Herald+Square+150+W+34th+St+area+reviews" target="_blank" rel="noopener">Primark Herald Square</a></h2>
+    <p class="meta">Budget fashion • Herald Square • 0.4 mi</p>
+    <p>Low-cost clothing, basics, pajamas, accessories, and home.</p>
+    <p class="address">150 W 34th St area</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Primark+Herald+Square+150+W+34th+St+area" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="lululemon bryant park athleisure bryant park running, yoga, athleisure, and technical basics.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Lululemon+Bryant+Park+5+Bryant+Park+area+reviews" target="_blank" rel="noopener">Lululemon Bryant Park</a></h2>
+    <p class="meta">Athleisure • Bryant Park • 0.3 mi</p>
+    <p>Running, yoga, athleisure, and technical basics.</p>
+    <p class="address">5 Bryant Park area</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Lululemon+Bryant+Park+5+Bryant+Park+area" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="nike house of innovation nyc sportswear fifth avenue sneakers, sportswear, running gear, and customization.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Nike+House+of+Innovation+NYC+650+5th+Ave+reviews" target="_blank" rel="noopener">Nike House of Innovation NYC</a></h2>
+    <p class="meta">Sportswear • Fifth Avenue • 0.8 mi</p>
+    <p>Sneakers, sportswear, running gear, and customization.</p>
+    <p class="address">650 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Nike+House+of+Innovation+NYC+650+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="adidas fifth avenue sportswear fifth avenue sneakers, workout clothing, soccer gear, and streetwear.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=adidas+Fifth+Avenue+565+5th+Ave+reviews" target="_blank" rel="noopener">adidas Fifth Avenue</a></h2>
+    <p class="meta">Sportswear • Fifth Avenue • 0.6 mi</p>
+    <p>Sneakers, workout clothing, soccer gear, and streetwear.</p>
+    <p class="address">565 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=adidas+Fifth+Avenue+565+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="puma nyc flagship sportswear fifth avenue sneakers, athletic clothing, and collaborations.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Puma+NYC+Flagship+609+5th+Ave+reviews" target="_blank" rel="noopener">Puma NYC Flagship</a></h2>
+    <p class="meta">Sportswear • Fifth Avenue • 0.7 mi</p>
+    <p>Sneakers, athletic clothing, and collaborations.</p>
+    <p class="address">609 5th Ave</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Puma+NYC+Flagship+609+5th+Ave" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="alo yoga flatiron / midtown south athleisure midtown south athleisure sets, lounge, and workout clothes.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Alo+Yoga+Flatiron+/+Midtown+South+164+5th+Ave+/+search+nearby+reviews" target="_blank" rel="noopener">Alo Yoga Flatiron / Midtown South</a></h2>
+    <p class="meta">Athleisure • Midtown South • ~1.0 mi</p>
+    <p>Athleisure sets, lounge, and workout clothes.</p>
+    <p class="address">164 5th Ave / search nearby</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Alo+Yoga+Flatiron+/+Midtown+South+164+5th+Ave+/+search+nearby" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="victoria’s secret herald square lingerie / apparel herald square lingerie, sleepwear, activewear, and beauty.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Victoria’s+Secret+Herald+Square+1328+Broadway+reviews" target="_blank" rel="noopener">Victoria’s Secret Herald Square</a></h2>
+    <p class="meta">Lingerie / apparel • Herald Square • 0.3 mi</p>
+    <p>Lingerie, sleepwear, activewear, and beauty.</p>
+    <p class="address">1328 Broadway</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Victoria’s+Secret+Herald+Square+1328+Broadway" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="the north face fifth avenue outdoor apparel fifth avenue outerwear, fleece, packs, and outdoor basics.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=The+North+Face+Fifth+Avenue+510+5th+Ave+area+reviews" target="_blank" rel="noopener">The North Face Fifth Avenue</a></h2>
+    <p class="meta">Outdoor apparel • Fifth Avenue • 0.4 mi</p>
+    <p>Outerwear, fleece, packs, and outdoor basics.</p>
+    <p class="address">510 5th Ave area</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=The+North+Face+Fifth+Avenue+510+5th+Ave+area" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Major" data-search="patagonia upper west / meatpacking nearby outdoor apparel nearby outdoor and sustainable apparel; included as a nearby option to verify before visiting.">
+    <div class="pill">Major</div>
+    <h2><a href="https://www.google.com/search?q=Patagonia+Upper+West+/+Meatpacking+nearby+Search+nearby+reviews" target="_blank" rel="noopener">Patagonia Upper West / Meatpacking nearby</a></h2>
+    <p class="meta">Outdoor apparel • Nearby • ~1 mi+</p>
+    <p>Outdoor and sustainable apparel; included as a nearby option to verify before visiting.</p>
+    <p class="address">Search nearby</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Patagonia+Upper+West+/+Meatpacking+nearby+Search+nearby" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Vintage / thrift" data-search="vintage on 46th vintage clothing times square curated 80s, 90s, and early-2000s clothing.">
+    <div class="pill">Vintage / thrift</div>
+    <h2><a href="https://www.google.com/search?q=Vintage+on+46th+46th+St+near+Times+Square+reviews" target="_blank" rel="noopener">Vintage on 46th</a></h2>
+    <p class="meta">Vintage clothing • Times Square • 0.4 mi</p>
+    <p>Curated 80s, 90s, and early-2000s clothing.</p>
+    <p class="address">46th St near Times Square</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Vintage+on+46th+46th+St+near+Times+Square" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Vintage / thrift" data-search="vintage thrift west thrift / vintage west midtown / chelsea secondhand clothing and accessories; good for designer and unusual finds.">
+    <div class="pill">Vintage / thrift</div>
+    <h2><a href="https://www.google.com/search?q=Vintage+Thrift+West+242+W+10th?+/+West+Midtown+listing+varies+reviews" target="_blank" rel="noopener">Vintage Thrift West</a></h2>
+    <p class="meta">Thrift / vintage • West Midtown / Chelsea • ~1 mi</p>
+    <p>Secondhand clothing and accessories; good for designer and unusual finds.</p>
+    <p class="address">242 W 10th? / West Midtown listing varies</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Vintage+Thrift+West+242+W+10th?+/+West+Midtown+listing+varies" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Vintage / thrift" data-search="buffalo exchange chelsea buy-sell-trade resale chelsea affordable resale, current fashion, vintage, shoes, and accessories.">
+    <div class="pill">Vintage / thrift</div>
+    <h2><a href="https://www.google.com/search?q=Buffalo+Exchange+Chelsea+114+W+26th+St+reviews" target="_blank" rel="noopener">Buffalo Exchange Chelsea</a></h2>
+    <p class="meta">Buy-sell-trade resale • Chelsea • 0.8 mi</p>
+    <p>Affordable resale, current fashion, vintage, shoes, and accessories.</p>
+    <p class="address">114 W 26th St</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Buffalo+Exchange+Chelsea+114+W+26th+St" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Vintage / thrift" data-search="crossroads trading chelsea buy-sell-trade resale nomad / chelsea secondhand contemporary brands, denim, bags, and trend pieces.">
+    <div class="pill">Vintage / thrift</div>
+    <h2><a href="https://www.google.com/search?q=Crossroads+Trading+Chelsea+24+W+26th+St+reviews" target="_blank" rel="noopener">Crossroads Trading Chelsea</a></h2>
+    <p class="meta">Buy-sell-trade resale • NoMad / Chelsea • 0.8 mi</p>
+    <p>Secondhand contemporary brands, denim, bags, and trend pieces.</p>
+    <p class="address">24 W 26th St</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Crossroads+Trading+Chelsea+24+W+26th+St" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Vintage / thrift" data-search="chelsea flea vintage market chelsea weekend flea market with vintage clothing, accessories, and antiques.">
+    <div class="pill">Vintage / thrift</div>
+    <h2><a href="https://www.google.com/search?q=Chelsea+Flea+29+W+25th+St+reviews" target="_blank" rel="noopener">Chelsea Flea</a></h2>
+    <p class="meta">Vintage market • Chelsea • 0.9 mi</p>
+    <p>Weekend flea market with vintage clothing, accessories, and antiques.</p>
+    <p class="address">29 W 25th St</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Chelsea+Flea+29+W+25th+St" target="_blank" rel="noopener">Open map</a>
+  </article>
+  <article class="card" data-type="Vintage / thrift" data-search="city opera thrift shop thrift / vintage chelsea curated thrift supporting the opera, known for vintage and formalwear.">
+    <div class="pill">Vintage / thrift</div>
+    <h2><a href="https://www.google.com/search?q=City+Opera+Thrift+Shop+513+W+26th+St+reviews" target="_blank" rel="noopener">City Opera Thrift Shop</a></h2>
+    <p class="meta">Thrift / vintage • Chelsea • 1.0 mi</p>
+    <p>Curated thrift supporting the opera, known for vintage and formalwear.</p>
+    <p class="address">513 W 26th St</p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=City+Opera+Thrift+Shop+513+W+26th+St" target="_blank" rel="noopener">Open map</a>
+  </article>
+</section>
+<section id="feedback" class="feedback">
+  <h2>Feedback</h2>
+  <p>Know a store that should be added, removed, or corrected? Drop it here. This form is front-end only for GitHub Pages, so connect it to Formspree, Google Forms, or another form tool to collect responses.</p>
+  <form action="https://formspree.io/f/your-form-id" method="POST">
+    <label>Your name <input name="name" placeholder="Optional"></label>
+    <label>Email <input name="email" type="email" placeholder="Optional"></label>
+    <label>Feedback <textarea name="message" rows="5" placeholder="Add a store, suggest a correction, or tell us what you loved."></textarea></label>
+    <button type="submit">Send feedback</button>
+  </form>
+</section>
+</main>
+<footer>Made for people who love clothes • Starting point: 1411 Broadway, New York, NY</footer>
+<script src="script.js"></script>
+</body>
+</html>
